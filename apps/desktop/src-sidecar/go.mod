@@ -3,7 +3,7 @@ module github.com/ImpulseB23/Prismoid/sidecar
 go 1.26.0
 
 require (
-	github.com/coder/websocket v1.8.16
+	github.com/coder/websocket v1.8.17
 	github.com/rs/zerolog v1.35.1
 	golang.org/x/sys v0.51.0
 	google.golang.org/grpc v1.86.0
